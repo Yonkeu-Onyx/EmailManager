@@ -27,3 +27,5 @@ A cloud option, so people can choose a more powerful model, and so I can compare
 Audio summaries, so you can listen to your day or your week instead of reading it.
 Notifications when something important arrives.
 
+pip install -e ".[dev]
+
